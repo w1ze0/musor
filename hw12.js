@@ -62,4 +62,4 @@ console.log(
     donk: 17,
     "stary bog": 4,
   })
-); z
+); 
